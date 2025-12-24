@@ -1,0 +1,22 @@
+# Pipecat core dependencies
+pipecat-ai[cartesia,openai,silero,deepgram,websocket,runner]>=0.0.83
+pipecatcloud>=0.2.4
+
+# Data processing
+pandas>=2.0.0
+
+# Environment and configuration
+python-dotenv>=1.0.0
+
+# Logging
+loguru>=0.7.0
+
+# Twilio for phone integration
+twilio>=8.0.0
+
+# Azure services (optional - for Azure STT and Blob Storage)
+azure-storage-blob>=12.0.0
+
+# Standard library modules used (no installation needed):
+# - os, re, json, asyncio, time, smtplib, datetime, typing, difflib, email, csv
+
